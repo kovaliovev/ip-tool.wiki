@@ -1,8 +1,8 @@
 # Welcome to the ip-tool wiki!
 All documentation and information about library is collected here :)
-
+![betterLogo](https://user-images.githubusercontent.com/111194749/236904143-8f705b67-62c7-4426-8ac7-aec02c8e82f0.png)
 ## To install the library:
-### git
+_**git**_
 ```shell
 git clone https://github.com/kovaliovev/ip-tool.git
 ```
