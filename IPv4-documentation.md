@@ -1,4 +1,8 @@
-# All `IPv4` class methods
+# All `IPv4` functionality
+
+## Property structures
+### `addressClasses`
+### `privateNetworks`
 
 ## Validation
 ### `isValide()`
@@ -7,12 +11,29 @@
 ### `isPrefixValide()`
 ### `isNetworkValide()`
 ### `isPrivate()`
+### `isNetworkIncludes()`
 
 ## Converting
-### `isPrivate()`
-### `isPrivate()`
-### `isPrivate()`
-### `isPrivate()`
-### `isPrivate()`
+### `parseNetwork()`
+### `toArray()`
+### `fromArray()`
+### `toInteger()`
+### `fromInteger()`
+### `toBinary()`
+### `maskToBinary()`
+### `fromBinary()`
+### `maskToPrefix()`
+### `maskFromPrefix()`
+### `wildcardMaskFromPrefix()`
+
 ## Getting info
+### `getNetworkAddress()`
+### `getNetworkBroadcastAddress()`
+### `getClass()`
+### `getHostsCount()`
+### `getNetworkUsableHostRange()`
+### `getNetworkInfo()`
+
 ## Subnetting
+### `splitNetworkInHalf()`
+### `networkSubnet()`
