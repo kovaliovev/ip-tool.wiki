@@ -19,7 +19,7 @@ const ipv4 = new IPv4();
 const ipv6 = new IPv6();
 ```
 
-* **step 3:** use classes methods and of course [let us know your comments and wishes!](https://github.com/kovaliovev/ip-tool/discussions)
+* **step 3:** use methods of instances and of course [let us know your comments and wishes!](https://github.com/kovaliovev/ip-tool/discussions)
 ```js
 while(ipv4.isValide('123.45.6.7')) {
   console.log('Wow! I am so cool!');
