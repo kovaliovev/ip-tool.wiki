@@ -21,7 +21,7 @@
 ## Converting
 ### [`parseNetwork()`](https://github.com/kovaliovev/ip-tool/wiki/parseNetwork())
 ### [`toArray()`](https://github.com/kovaliovev/ip-tool/wiki/toArray())
-### `fromArray()`
+### [`fromArray()`](https://github.com/kovaliovev/ip-tool/wiki/fromArray())
 ### `toInteger()`
 ### `fromInteger()`
 ### `toBinary()`
