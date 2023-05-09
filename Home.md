@@ -25,3 +25,9 @@ while(ipv4.isValide('123.45.6.7')) {
   console.log('Wow! I am so cool!');
 }
 ```
+
+## To read documentation:
+* For ip version 4:
+>
+* For ip version 6:
+>
