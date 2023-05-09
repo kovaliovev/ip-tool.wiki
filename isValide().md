@@ -15,6 +15,7 @@ ipv4.isValide('255.255.255.255');   // true
 ipv4.isValide('128.64.255.32');     // true
 ipv4.isValide('0.0.0.100');         // true
 ipv4.isValide('69.69.69.69');       // true
+
 ipv4.isValide(22);                  // false
 ipv4.isValide(['128.64.255.32']);   // false
 ipv4.isValide({ '128.64.255.32' }); // false
