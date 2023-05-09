@@ -19,7 +19,7 @@
 ***
 
 ## Converting
-### `parseNetwork()`
+### [`parseNetwork()`](https://github.com/kovaliovev/ip-tool/wiki/parseNetwork())
 ### `toArray()`
 ### `fromArray()`
 ### `toInteger()`
