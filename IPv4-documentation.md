@@ -3,6 +3,7 @@
 ## Property structures
 
 ### `addressClasses`
+##### Description
 Object that contains first bits of ip address as a key, and corresponding class of ip network as a value.
 > firstBits: addressClass
 ```js
@@ -14,9 +15,14 @@ addressClasses = {
       1111: 'E',
     };
 ```
-Can be used to obtain class of ip address by binary form of address.
+##### Usage
+* Can be used to obtain class of ip address by binary form of address.
+* Is used in [`getClass()`](`###getClass()`) method.
+
 ***
+
 ### `privateNetworks`
+##### Description 
 Object that contains addresses of private ip networks as key, and their description as value.
 > networkAddress: description
 ```js
@@ -29,8 +35,12 @@ privateNetworks = {
       '198.18.0.0/15':  'benchmark testing',
     };
 ```
-Can be used to check if ip address is private.
+##### Usage
+* Can be used to check if ip address is private.
+* Is used in [`isPrivate`](`###isPrivate()`) method.
+
 ***
+
 ## Validation
 ### `isValide()`
 ### `isBinaryValide()`
