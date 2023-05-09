@@ -6,7 +6,7 @@ Ip network **must be correct**. ([see validation](https://github.com/kovaliovev/
 
 ##### Contract
 **`Parameters`**:
- * `network` — ip network to parse.  
+ * `network: string` — ip network to parse.  
 
 **`Return`**:
  * `[address: string, prefix: number]`   
