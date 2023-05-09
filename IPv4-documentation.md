@@ -3,8 +3,9 @@
 ## Property structures
 
 ### [`addressClasses`](https://github.com/kovaliovev/ip-tool/wiki/addressClasses)
+### [`privateNetworks`](https://github.com/kovaliovev/ip-tool/wiki/privateNetworks)
 
-### `privateNetworks`
+***
 
 ## Validation
 ### `isValide()`
