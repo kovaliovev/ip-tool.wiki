@@ -13,4 +13,4 @@ addressClasses = {
 ```
 ##### Usage
 * Can be used to obtain class of ip address by binary form of address.
-* Is used in [`getClass()`](...) method.
+* Is used in `getClass()` method.
