@@ -5,24 +5,6 @@
 ### [`addressClasses`](https://github.com/kovaliovev/ip-tool/wiki/addressClasses)
 
 ### `privateNetworks`
-##### Description 
-Object that contains addresses of private ip networks as key, and their description as value.
-> networkAddress: description
-```js
-privateNetworks = {
-      '10.0.0.0/8':     'local communications',
-      '172.16.0.0/12':  'local communications',
-      '192.168.0.0/16': 'local communications',
-      '100.64.0.0/10':  'shared address space',
-      '192.0.0.0/24':   'IETF protocol assignments',
-      '198.18.0.0/15':  'benchmark testing',
-    };
-```
-##### Usage
-* Can be used to check if ip address is private.
-* Is used in [`isPrivate`](https://github.com/kovaliovev/ip-tool/wiki/IPv4-documentation#isprivate) method.
-
-***
 
 ## Validation
 ### `isValide()`
