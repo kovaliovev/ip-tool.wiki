@@ -6,8 +6,8 @@ Ip network and ip address **must be correct**. ([see validation](https://github.
 
 ##### Contract
 **`Parameters`**:
- * `network` — ip network to check including in.  
- * `ip` — ip address.
+ * `network: string` — ip network to check including in.  
+ * `ip: string` — ip address.
 
 **`Return`**:
  * `true`/`false`   
