@@ -14,4 +14,4 @@ privateNetworks = {
 ```
 ##### Usage
 * Can be used to check if ip address is private.
-* Is used in [`isPrivate()`](https://github.com/kovaliovev/ip-tool/wiki/IPv4-documentation#isprivate) method.
+* Is used in [`isPrivate()`](https://github.com/kovaliovev/ip-tool/wiki/IPv4-documentation#isprivate()) method.
