@@ -11,7 +11,7 @@
 ### [`isValide()`](https://github.com/kovaliovev/ip-tool/wiki/isValide())
 ### [`isBinaryValide()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValide())
 ### [`isMaskValide()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
-### `isPrefixValide()`
+### [`isPrefixValide()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
 ### `isNetworkValide()`
 ### `isPrivate()`
 ### `isNetworkIncludes()`
