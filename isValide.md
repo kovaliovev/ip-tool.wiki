@@ -3,7 +3,7 @@
 Method that allows you to check the correctness of the ip address.  
 Correct ip address must be a **string** in format: `X.X.X.X`, where `X` is a number from **0** to **255**.
 ##### Contract
-**`Arguments`**:
+**`Parameters`**:
  * `ip` — value, that will be checked.  
 
 **`Return`**:
