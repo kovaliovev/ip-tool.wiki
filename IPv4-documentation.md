@@ -8,7 +8,7 @@
 ***
 
 ## Validation
-### `isValide()`
+### [`isValide()`](https://github.com/kovaliovev/ip-tool/wiki/isValide)
 ### `isBinaryValide()`
 ### `isMaskValide()`
 ### `isPrefixValide()`
