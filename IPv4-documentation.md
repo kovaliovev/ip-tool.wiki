@@ -17,7 +17,7 @@ addressClasses = {
 ```
 ##### Usage
 * Can be used to obtain class of ip address by binary form of address.
-* Is used in [`getClass()`](`getClass()`) method.
+* Is used in [`getClass()`](`#getClass()`) method.
 
 ***
 
@@ -37,7 +37,7 @@ privateNetworks = {
 ```
 ##### Usage
 * Can be used to check if ip address is private.
-* Is used in [`isPrivate`](`isPrivate()`) method.
+* Is used in [`isPrivate`](`#isPrivate()`) method.
 
 ***
 
