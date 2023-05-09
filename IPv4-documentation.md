@@ -13,7 +13,7 @@
 ### [`isMaskValide()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
 ### [`isPrefixValide()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
 ### [`isNetworkValide()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkValide())
-### `isPrivate()`
+### [`isPrivate()`](https://github.com/kovaliovev/ip-tool/wiki/isPrivate())
 ### `isNetworkIncludes()`
 
 ***
