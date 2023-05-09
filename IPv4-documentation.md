@@ -10,7 +10,7 @@
 ## Validation
 ### [`isValide()`](https://github.com/kovaliovev/ip-tool/wiki/isValide())
 ### [`isBinaryValide()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValide())
-### `isMaskValide()`
+### [`isMaskValide()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
 ### `isPrefixValide()`
 ### `isNetworkValide()`
 ### `isPrivate()`
