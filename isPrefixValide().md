@@ -17,6 +17,7 @@ ipv4.isPrefixValide(0);    // true
 ipv4.isPrefixValide(32);   // true
 ipv4.isPrefixValide(17);   // true
 ipv4.isPrefixValide(1);    // true
+
 ipv4.isPrefixValide(-1);   // false
 ipv4.isPrefixValide(33);   // false
 ipv4.isPrefixValide(64);   // false
