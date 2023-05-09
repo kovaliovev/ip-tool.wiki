@@ -18,6 +18,7 @@ ipv4.isMaskValide('128.0.0.0');       // true
 ipv4.isMaskValide('255.240.0.0');     // true
 ipv4.isMaskValide('255.255.255.254'); // true
 ipv4.isMaskValide('255.255.255.252'); // true
+
 ipv4.isMaskValide('255.255.255.253'); // false
 ipv4.isMaskValide('111.1.0.0');       // false
 ipv4.isMaskValide('128.0.0.1');       // false
