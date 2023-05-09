@@ -13,7 +13,7 @@ List of private ip networks is in [`privateNetworks`](https://github.com/kovalio
 
 ##### Exceptions
 
-`Invalide ip address!`:  
+**`Invalide ip address!`**:  
 * entered argument is not a correct ip address.
 
 ##### Usage
