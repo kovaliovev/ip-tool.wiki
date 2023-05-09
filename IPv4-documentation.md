@@ -16,6 +16,8 @@
 ### `isPrivate()`
 ### `isNetworkIncludes()`
 
+***
+
 ## Converting
 ### `parseNetwork()`
 ### `toArray()`
@@ -29,6 +31,8 @@
 ### `maskFromPrefix()`
 ### `wildcardMaskFromPrefix()`
 
+***
+
 ## Getting info
 ### `getNetworkAddress()`
 ### `getNetworkBroadcastAddress()`
@@ -36,6 +40,8 @@
 ### `getHostsCount()`
 ### `getNetworkUsableHostRange()`
 ### `getNetworkInfo()`
+
+***
 
 ## Subnetting
 ### `splitNetworkInHalf()`
