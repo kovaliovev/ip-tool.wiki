@@ -14,7 +14,7 @@
 ### [`isPrefixValide()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
 ### [`isNetworkValide()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkValide())
 ### [`isPrivate()`](https://github.com/kovaliovev/ip-tool/wiki/isPrivate())
-### `isNetworkIncludes()`
+### [`isNetworkIncludes()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkIncludes())
 
 ***
 
