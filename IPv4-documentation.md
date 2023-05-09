@@ -29,7 +29,6 @@
 ### `fromBinary()`
 ### `maskToPrefix()`
 ### `maskFromPrefix()`
-### `wildcardMaskFromPrefix()`
 
 ***
 
