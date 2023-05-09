@@ -3,10 +3,11 @@
 ##### Description
 Method that allows you to check if ip address is private (if private network includes ip address).  
 List of private ip networks is in [`privateNetworks`](https://github.com/kovaliovev/ip-tool/wiki/privateNetworks) object.  
+Ip address **must be correct**. ([see validation](https://github.com/kovaliovev/ip-tool/wiki/IPv4-documentation#validation))
 
 ##### Contract
 **`Parameters`**:
- * `ip` — address, that will be checked.  
+ * `ip: string` — address, that will be checked.  
 
 **`Return`**:
 * `true`/`false`   
