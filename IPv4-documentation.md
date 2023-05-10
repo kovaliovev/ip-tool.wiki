@@ -43,5 +43,5 @@
 ***
 
 ## Subnetting
-### `splitNetworkInHalf()`
+### [`splitNetworkInHalf()`](https://github.com/kovaliovev/ip-tool/wiki/splitNetworkInHalf())
 ### `networkSubnet()`
