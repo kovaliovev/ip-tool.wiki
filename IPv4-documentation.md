@@ -38,7 +38,7 @@
 ### [`getClass()`](https://github.com/kovaliovev/ip-tool/wiki/getClass())
 ### [`getHostsCount()`](https://github.com/kovaliovev/ip-tool/wiki/getHostsCount())
 ### [`getNetworkUsableHostRange()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkUsableHostRange())
-### `getNetworkInfo()`
+### [`getNetworkInfo()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkInfo())
 
 ***
 
