@@ -22,7 +22,7 @@
 ### [`parseNetwork()`](https://github.com/kovaliovev/ip-tool/wiki/parseNetwork())
 ### [`toArray()`](https://github.com/kovaliovev/ip-tool/wiki/toArray())
 ### [`fromArray()`](https://github.com/kovaliovev/ip-tool/wiki/fromArray())
-### `toInteger()`
+### [`toInteger()`](https://github.com/kovaliovev/ip-tool/wiki/toInteger())
 ### `fromInteger()`
 ### `toBinary()`
 ### `maskToBinary()`
