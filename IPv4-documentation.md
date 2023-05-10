@@ -27,7 +27,7 @@
 ### [`toBinary()`](https://github.com/kovaliovev/ip-tool/wiki/toBinary())
 ### [`maskToBinary()`](https://github.com/kovaliovev/ip-tool/wiki/maskToBinary())
 ### [`fromBinary()`](https://github.com/kovaliovev/ip-tool/wiki/fromBinary())
-### [`subnetMaskToPrefix()`](https://github.com/kovaliovev/ip-tool/wiki/maskToPrefix())
+### [`subnetMaskToPrefix()`](https://github.com/kovaliovev/ip-tool/wiki/subnetMaskToPrefix())
 ### [`maskFromPrefix()`](https://github.com/kovaliovev/ip-tool/wiki/maskFromPrefix())
 
 ***
