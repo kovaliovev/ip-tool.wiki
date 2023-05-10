@@ -39,6 +39,6 @@ ipv4.maskfromPrefix('UKRAINE', true); // Error: Invalide prefix entered!
 
 // PAY ATTENTION!!!
 // if you call method with only `prefix` argument, subnet mask will be returned
-ipv4.maskToBinary(12); // '255.240.0.0'
+ipv4.maskfromPrefix(12); // '255.240.0.0'
 ```
 * Is used in other methods.
