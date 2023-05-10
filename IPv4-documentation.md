@@ -28,7 +28,7 @@
 ### [`maskToBinary()`](https://github.com/kovaliovev/ip-tool/wiki/maskToBinary())
 ### [`fromBinary()`](https://github.com/kovaliovev/ip-tool/wiki/fromBinary())
 ### [`maskToPrefix()`](https://github.com/kovaliovev/ip-tool/wiki/maskToPrefix())
-### `maskFromPrefix()`
+### [`maskFromPrefix()`](https://github.com/kovaliovev/ip-tool/wiki/maskFromPrefix())
 
 ***
 
