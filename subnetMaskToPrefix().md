@@ -1,4 +1,4 @@
-### `maskToPrefix(mask)`
+### `subnetMaskToPrefix(mask)`
 
 ##### Description
 Method that allows you convert subnet mask to ip prefix.   
