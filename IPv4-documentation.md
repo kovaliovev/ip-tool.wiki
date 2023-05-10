@@ -33,7 +33,7 @@
 ***
 
 ## Getting info
-### `getNetworkAddress()`
+### [`getNetworkAddress()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkAddress())
 ### `getNetworkBroadcastAddress()`
 ### `getClass()`
 ### `getHostsCount()`
