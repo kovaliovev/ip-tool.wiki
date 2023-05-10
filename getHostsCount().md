@@ -1,7 +1,7 @@
 ### `getHostsCount(prefix)`
 
 ##### Description
-Method that allows you get total number of hosts in ip network by prefix.  
+Method that allows you get **total **number of hosts in ip network **by prefix**.  
 Ip prefix **must be correct**. ([see validation](https://github.com/kovaliovev/ip-tool/wiki/IPv4-documentation#validation))
 
 ##### Contract
