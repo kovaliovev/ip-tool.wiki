@@ -31,4 +31,4 @@ ipv4.getClass('10.255.255.256');  // Error: Invalide ip address!
 ipv4.getClass('10.0.0.one');      // Error: Invalide ip address!
 ipv4.getClass('127.0.0.0.10');    // Error: Invalide ip address!
 ```
-* Is used in `[getNetworkInfo()](https://github.com/kovaliovev/ip-tool/wiki/getNetworkInfo())` method.
+* Is used in [`getNetworkInfo()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkInfo()) method.
