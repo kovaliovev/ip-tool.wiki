@@ -36,7 +36,7 @@
 ### [`getNetworkAddress()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkAddress())
 ### [`getNetworkBroadcastAddress()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkBroadcastAddress())
 ### [`getClass()`](https://github.com/kovaliovev/ip-tool/wiki/getClass())
-### `getHostsCount()`
+### [`getHostsCount()`](https://github.com/kovaliovev/ip-tool/wiki/getHostsCount())
 ### `getNetworkUsableHostRange()`
 ### `getNetworkInfo()`
 
