@@ -64,7 +64,7 @@ ipv4.getNetworkInfo('192.64.0.0/16');
 //   lastHostAddress: '192.64.255.254',
 //   broadcastAddress: '192.64.255.255',
 //   isPrivate: false,
-//  },
+//  }
 
 ipv4.getNetworkInfo('222.67.30.32/29');
 // {
@@ -81,7 +81,7 @@ ipv4.getNetworkInfo('222.67.30.32/29');
 //   lastHostAddress: '222.67.30.38',
 //   broadcastAddress: '222.67.30.39',
 //   isPrivate: false,
-// },
+// }
 
 ipv4.getNetworkInfo('198.19.0.0/15'); // Error: Invalide ip network!
 ```
