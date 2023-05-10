@@ -15,6 +15,7 @@ Ip address and prefix **must be correct**. ([see validation](https://github.com/
 ##### Exceptions
 **`Invalide ip address!`**:  
 * entered argument is not a correct ip address.   
+
 **`Invalide subnet mask!`**:  
 * entered argument is not a correct subnet mask.   
 
