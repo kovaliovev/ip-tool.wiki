@@ -32,4 +32,4 @@ ipv4.isPrivate('69.69.69.69'); // false
 
 ipv4.isPrivate('ip.add.re.ss'); // Error: Invalide ip address!
 ```
-* Is used in `getNetworkInfo()` method.
+* Is used in [`getNetworkInfo()`](https://github.com/kovaliovev/ip-tool/wiki/getNetworkInfo()) method.
