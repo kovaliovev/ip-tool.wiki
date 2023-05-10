@@ -33,4 +33,4 @@ ipv4.getNetworkAddress(255, '255.255.128.0');                 // Error: Invalide
 ipv4.getNetworkAddress('255.200.100.10', '255.255.255.250');  // Error: Invalide subnet mask!
 ipv4.getNetworkAddress('255.200.100.10', true);               // Error: Invalide subnet mask!
 ```
-* Is used in other methods.
+* Is used in [`isNetworkIncludes()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkIncludes()) method.
