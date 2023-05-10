@@ -10,7 +10,7 @@ Ip address **must be correct**. ([see validation](https://github.com/kovaliovev/
  * `ip: string` — ip address.  
 
 **`Return`**:
-* `string` — `A/B/C/D/E` class.
+* `string` — `A`/`B`/`C`/`D`/`E` class.
 
 ##### Exceptions
 
