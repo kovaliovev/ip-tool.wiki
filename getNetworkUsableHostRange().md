@@ -10,7 +10,7 @@ Ip network **must be correct**. ([see validation](https://github.com/kovaliovev/
 
 **`Return`**:
 * `{ firstHostAddress: string, lastHostAddress: string}` — object with first and last ip addresses.  
-* **If network has not usable hosts, return will be: `{ firstHostAddress: 'Not available', lastHostAddress: 'Not available'}`**
+* **If network has not usable hosts, return will be:** `{ firstHostAddress: 'Not available', lastHostAddress: 'Not available'}`
 ##### Exceptions
 
 **`Invalide ip network!`**:  
