@@ -2,7 +2,7 @@
 
 ##### Description
 Method that allows you to check if ipv6 address is a short format(compressed).  
-Ip address **must be correct**. ([see validation](https://github.com/kovaliovev/ip-tool/wiki/IPv4-documentation#validation))
+Ip address **must be correct**. ([see validation](https://github.com/kovaliovev/ip-tool/wiki/IPv6-documentation#validation))
 
 ##### Contract
 **`Parameters`**:
