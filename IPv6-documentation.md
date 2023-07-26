@@ -8,7 +8,7 @@
 
 ## Converting
 ### [`toLong()`](https://github.com/kovaliovev/ip-tool/wiki/toLong())
-
+### [`toShort()`](https://github.com/kovaliovev/ip-tool/wiki/toShort())
 ***
 
 _In development..._
