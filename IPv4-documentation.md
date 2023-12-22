@@ -8,7 +8,7 @@
 ***
 
 ## Validation
-### [`isValid()`](https://github.com/kovaliovev/ip-tool/wiki/isValide()-(IPv4))
+### [`isValid()`](https://github.com/kovaliovev/ip-tool/wiki/isValid()-(IPv4))
 ### [`isBinaryValid()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValide())
 ### [`isMaskValid()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
 ### [`isPrefixValid()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
