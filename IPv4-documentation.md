@@ -8,11 +8,11 @@
 ***
 
 ## Validation
-### [`isValide()`](https://github.com/kovaliovev/ip-tool/wiki/isValide()-(IPv4))
-### [`isBinaryValide()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValide())
-### [`isMaskValide()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
-### [`isPrefixValide()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
-### [`isNetworkValide()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkValide())
+### [`isValid()`](https://github.com/kovaliovev/ip-tool/wiki/isValide()-(IPv4))
+### [`isBinaryValid()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValide())
+### [`isMaskValid()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
+### [`isPrefixValid()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
+### [`isNetworkValid()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkValide())
 ### [`isPrivate()`](https://github.com/kovaliovev/ip-tool/wiki/isPrivate())
 ### [`isNetworkIncludes()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkIncludes())
 
