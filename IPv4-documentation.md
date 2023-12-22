@@ -9,10 +9,10 @@
 
 ## Validation
 ### [`isValid()`](https://github.com/kovaliovev/ip-tool/wiki/isValid()-(IPv4))
-### [`isBinaryValid()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValide())
-### [`isMaskValid()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValide())
-### [`isPrefixValid()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValide())
-### [`isNetworkValid()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkValide())
+### [`isBinaryValid()`](https://github.com/kovaliovev/ip-tool/wiki/isBinaryValid())
+### [`isMaskValid()`](https://github.com/kovaliovev/ip-tool/wiki/isMaskValid())
+### [`isPrefixValid()`](https://github.com/kovaliovev/ip-tool/wiki/isPrefixValid())
+### [`isNetworkValid()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkValid())
 ### [`isPrivate()`](https://github.com/kovaliovev/ip-tool/wiki/isPrivate())
 ### [`isNetworkIncludes()`](https://github.com/kovaliovev/ip-tool/wiki/isNetworkIncludes())
 
